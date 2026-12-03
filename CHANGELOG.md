@@ -4,6 +4,16 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.1-r1] — 2026-12-03
+
+### Removed
+- **SIM Contact Book (`Contacts` page).** Removed `contacts.js`, `contacts.uc`,
+  and the `get_contacts` / `save_contact` / `delete_contact` /
+  `delete_contacts_bulk` / `import_contacts` ubus methods because the MDM9207
+  `core_app` firmware on HH41V (`HH41_HL_02.00_09`) does not implement the
+  phonebook module and rejects all phonebook `pack` RPCs with
+  `unknown error (111111111)`.
+
 ## [1.3.0-r1] — 2026-11-26
 
 ### Added
